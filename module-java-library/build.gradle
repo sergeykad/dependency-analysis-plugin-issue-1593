@@ -1,0 +1,11 @@
+plugins {
+    id 'java-library'
+}
+
+dependencies {
+    // This is intentionally UNUSED - should be detected
+    implementation 'org.apache.commons:commons-lang3:3.12.0'
+
+    // Actually used
+    implementation 'com.google.guava:guava:31.1-jre'
+}
